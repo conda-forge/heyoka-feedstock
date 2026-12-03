@@ -2,7 +2,7 @@
 
 if [[ "$target_platform" == osx-* ]]; then
     # Workaround for compile issues on older OSX SDKs.
-    export CXXFLAGS="$CXXFLAGS -fno-aligned-allocation -DCATCH_CONFIG_NO_CPP17_UNCAUGHT_EXCEPTIONS -D_LIBCPP_DISABLE_AVAILABILITY"
+    export CXXFLAGS="$CXXFLAGS -D_LIBCPP_DISABLE_AVAILABILITY"
 fi
 
 # IPO setup.
