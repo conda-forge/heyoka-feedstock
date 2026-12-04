@@ -9,7 +9,7 @@ source:
   sha256: 89d2cebb9ef16a77cd69e9099bcfa23d1551eae43428fe3d255373aebc82ea9c
 
 build:
-  number: 0
+  number: 1
   run_exports:
     # SO name changes at minor rev bumps.
     - {{ pin_subpackage('heyoka', max_pin='x.x') }}
