@@ -33,4 +33,4 @@ tbb_devel:
 zlib:
 - '1'
 zstd:
-- '1.5'
+- '1.6'
